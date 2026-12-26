@@ -7,6 +7,8 @@ Changelog, and the project uses Semantic Versioning.
 
 ## [Unreleased]
 
+## [0.23.0] - 2026-12-26
+
 ### Added
 
 - Added a Pilatus PC-12 NGX checklist for the full flight from Before Engine

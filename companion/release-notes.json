@@ -3,6 +3,16 @@
   "companionSince": "0.3.0",
   "releases": [
     {
+      "version": "0.23.0",
+      "date": "2026-12-26",
+      "highlight": "The Pilatus PC-12 NGX gets a checklist for the full flight.",
+      "features": [
+        "Adds a Pilatus PC-12 NGX checklist from Before Engine Start to Shutdown.",
+        "Includes the ATC steps on the ground and the speeds and limits for takeoff, approach and landing."
+      ],
+      "fixes": []
+    },
+    {
       "version": "0.22.0",
       "date": "2026-11-07",
       "highlight": "The AT-802 refill cycle now has its own Scooping phase.",

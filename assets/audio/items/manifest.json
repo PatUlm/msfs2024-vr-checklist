@@ -39,7 +39,7 @@
     {
       "id": "pilatus-pc-12-ngx",
       "revision": "2026-12-26",
-      "items": 56
+      "items": 59
     },
     {
       "id": "sikorsky-mh-60",
@@ -1229,6 +1229,11 @@
       "recipeHash": "1ed208b136e97bb3e5fa416c3380be009167aefc1198f9f5b4dab853ff8436c5"
     },
     {
+      "file": "item-cbf79d35d96687e7.opus",
+      "sha256": "70d54e9fa6c4a20238b747af0ec1488e641c404098c46e6e7f533ef24c7211e0",
+      "recipeHash": "cbf79d35d96687e7828c75b6f558dfb1ca1886b78254744249eeda3c35ca965a"
+    },
+    {
       "file": "item-1e784cfd92c7c34f.opus",
       "sha256": "5959d92430279178224e178d7c373f5254ad6888442b2721c5cae414b7d66b98",
       "recipeHash": "1e784cfd92c7c34f949e6a493996f8d09f45e1263af51f85b6d13b1fb16d31c1"
@@ -1322,11 +1327,6 @@
       "file": "item-d83ea674213f74a3.opus",
       "sha256": "b1331f0d35b0eb7dfee47e4efa32b9c545e2c58f491774039d5cb90bdcf2a3ec",
       "recipeHash": "d83ea674213f74a3d41466736a0e3194ded271b46134b9d20612b553d0758a86"
-    },
-    {
-      "file": "item-086538447dfe6c20.opus",
-      "sha256": "84272b5423df844dd80ef97467b74751ae597636277e75be0882cf388c696ff3",
-      "recipeHash": "086538447dfe6c2022ccd0aba27466f6cd7bf522335a026363e179b263203bd8"
     },
     {
       "file": "item-9fc7d0c308c3a4d9.opus",
@@ -1616,6 +1616,7 @@
     "diamond-da42/before-taxi/atis": "item-ed4e2b3a19315e7b.opus",
     "airbus-a400m/before-engine-start/altimeters": "item-bec9cbc573a9dda1.opus",
     "diamond-da42/before-taxi/altimeters": "item-bec9cbc573a9dda1.opus",
+    "pilatus-pc-12-ngx/before-taxi/altimeters": "item-bec9cbc573a9dda1.opus",
     "airbus-a400m/before-engine-start/ifr-clearance": "item-88ba90752988559e.opus",
     "airbus-a400m/before-engine-start/transponder": "item-68940abaab69f12d.opus",
     "airbus-a400m/engine-start/beacon": "item-6f8dbe113ec1f803.opus",
@@ -1677,6 +1678,7 @@
     "airbus-a400m/takeoff/landing-lights": "item-ac19ebacf780ffae.opus",
     "diamond-da42/take-off-and-climb/landing-lights": "item-ac19ebacf780ffae.opus",
     "airbus-a400m/takeoff/altimeters-std": "item-1d557ce99c9f3bf0.opus",
+    "pilatus-pc-12-ngx/climb/altimeters": "item-1d557ce99c9f3bf0.opus",
     "airbus-a400m/descent-preparation/arrival": "item-a1874075422c7f2b.opus",
     "airbus-a400m/descent-preparation/approach-weather": "item-01ab3e3d048e27ca.opus",
     "airbus-a400m/descent-preparation/approach-minima-transition": "item-815be452b79d835b.opus",
@@ -1685,6 +1687,7 @@
     "airbus-a400m/descent/autopilot-altitude": "item-313307565c98730b.opus",
     "airbus-a400m/descent/ls": "item-427a26f00954880c.opus",
     "airbus-a400m/descent/altimeters": "item-8f37eda5566e85d4.opus",
+    "pilatus-pc-12-ngx/descent/altimeter": "item-8f37eda5566e85d4.opus",
     "airbus-a400m/descent/landing-lights": "item-2e155b9d4d0c656f.opus",
     "diamond-da42/approach/landing-lights": "item-2e155b9d4d0c656f.opus",
     "airbus-a400m/approach/activate-approach": "item-23fc152f8066dff9.opus",
@@ -1851,6 +1854,7 @@
     "pilatus-pc-12-ngx/before-engine-start/eps": "item-1ea509efc969e77c.opus",
     "pilatus-pc-12-ngx/before-engine-start/batteries": "item-e56e599005035a70.opus",
     "pilatus-pc-12-ngx/before-engine-start/gear": "item-1ed208b136e97bb3.opus",
+    "pilatus-pc-12-ngx/before-engine-start/oxygen-lever": "item-cbf79d35d96687e7.opus",
     "pilatus-pc-12-ngx/engine-start/nav-lights": "item-1e784cfd92c7c34f.opus",
     "pilatus-pc-12-ngx/engine-start/beacon-light": "item-89db0c7af9999db4.opus",
     "pilatus-pc-12-ngx/engine-start/engine-switch": "item-78c14eb16d88357f.opus",
@@ -1871,7 +1875,6 @@
     "pilatus-pc-12-ngx/climb/power-control-lever": "item-7128a575a9e980bf.opus",
     "pilatus-pc-12-ngx/climb/inertial-separator": "item-e636d99170dff7c2.opus",
     "pilatus-pc-12-ngx/descent/atis": "item-d83ea674213f74a3.opus",
-    "pilatus-pc-12-ngx/descent/altimeter": "item-086538447dfe6c20.opus",
     "pilatus-pc-12-ngx/approach/gear": "item-9fc7d0c308c3a4d9.opus",
     "pilatus-pc-12-ngx/approach/flaps": "item-b21640e9a260cf5e.opus",
     "pilatus-pc-12-ngx/landing/flaps": "item-12e0384a3e5fe73e.opus",

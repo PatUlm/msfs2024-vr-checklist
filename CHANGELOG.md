@@ -7,6 +7,12 @@ Changelog, and the project uses Semantic Versioning.
 
 ## [Unreleased]
 
+### Changed
+
+- The PC-12 NGX checklist turns the oxygen lever on before the engine start
+  and sets both altimeters: to QNH before taxi, to standard at the transition
+  altitude in the climb and back to QNH in the descent.
+
 ## [0.23.0] - 2026-12-26
 
 ### Added

@@ -57,6 +57,13 @@
           "response": "Down",
           "kind": "verify",
           "speech": "Verify gear: Down."
+        },
+        {
+          "id": "oxygen-lever",
+          "challenge": "OXYGEN Lever",
+          "response": "On",
+          "kind": "action",
+          "speech": "Oxygen lever: On."
         }
       ]
     },
@@ -111,6 +118,16 @@
           "response": "Get QNH",
           "kind": "communication",
           "speech": "A T C, A T I S: Get Q N H."
+        },
+        {
+          "id": "altimeters",
+          "challenge": "Altimeters [1+2]",
+          "response": "Set QNH",
+          "kind": "action",
+          "notes": [
+            "Use ATIS or METAR"
+          ],
+          "speech": "Altimeters one and two: Set Q N H from A T I S or M E T A R."
         },
         {
           "id": "ifr-clearance",
@@ -328,6 +345,14 @@
           "response": "Closed",
           "kind": "action",
           "speech": "Inertial separator: Closed."
+        },
+        {
+          "id": "altimeters",
+          "challenge": "Altimeters [1+2]",
+          "response": "STD",
+          "kind": "action",
+          "condition": "At transition altitude",
+          "speech": "Altimeters one and two: Standard at transition altitude."
         }
       ]
     },
@@ -345,11 +370,11 @@
         },
         {
           "id": "altimeter",
-          "challenge": "Altimeter",
+          "challenge": "Altimeters [1+2]",
           "response": "Set QNH",
           "kind": "action",
-          "speech": "Altimeter: Set Q N H.",
-          "decision": "Singular follows the manual (4-14); no Altimeters [1+2] as in other aircraft."
+          "condition": "At transition level or when instructed by ATC",
+          "speech": "At transition level or when instructed by air traffic control, altimeters one and two: Set Q N H."
         },
         {
           "id": "landing-lights",

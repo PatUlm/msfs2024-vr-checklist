@@ -146,23 +146,24 @@ attribution and the assessment of the reviewed set.
   end with the climb. The groups `Takeoff` and `Descent` to `Shutdown`, the
   speeds and the conditions follow the Pilatus
   [Pilot's Information Manual](https://manualshive.com/en/manual/pilatus/pc-12-ngx/1556198)
-  for the PC-12/47E from MSN 2001: Vr, Vfe, Vlo and the approach speed from
-  section 4-2, the green trim range from 4-8, power lever, gear and flap
-  retraction from 4-9, `MCP` from
-  4-11, ATIS and
-  altimeter from 4-13 and 4-14, the after-landing items from 4-17, the two
-  minutes at ground idle and the switch order from 4-18. Vr applies at the
-  maximum takeoff weight, the approach speed at the maximum landing weight.
-  `STBY BUS`, `EPS` with `Armed`, `Engine Switch` with `Run` and
-  `Power Control Lever` follow the manual, `INERT SEP` and `NAV Lights` the
-  cockpit labels. The checklist is a selection: a cruise group, the ice
-  protection steps including the inertial separator in the approach, the yaw
-  damper and the transponder are deliberately omitted. `Avionics Master [1+2]`,
-  `Generators [1+2]`, `Speed Bugs` and the autopilot check come from the
-  flight notes alone. `Before Taxi` places ATIS, IFR clearance and the flight
-  plan after the engine start because MSFS 2024 users report that two display
-  units stay dark on battery power until `GEN 1` is online and that external
-  power does not help
+  for the PC-12/47E from MSN 2001: the oxygen lever, `On` before the engine
+  start, from the oxygen limitation in section 2, Vr, Vfe, Vlo and the
+  approach speed from section 4-2, the green trim range from 4-8, power lever,
+  gear and flap retraction from 4-9, `MCP` and `STD` at the transition
+  altitude from 4-11, ATIS and altimeters from 4-13 and 4-14, the
+  after-landing items from 4-17, the two minutes at ground idle and the switch
+  order from 4-18. Vr applies at the maximum takeoff weight, the approach
+  speed at the maximum landing weight. `STBY BUS`, `EPS` with `Armed`,
+  `Engine Switch` with `Run` and `Power Control Lever` follow the manual,
+  `INERT SEP`, `NAV Lights` and `OXYGEN Lever` the cockpit labels. The
+  checklist is a selection: a cruise group, the ice protection steps including
+  the inertial separator in the approach, the yaw damper and the transponder
+  are deliberately omitted. `Avionics Master [1+2]`, `Generators [1+2]`,
+  `Speed Bugs` and the autopilot check come from the flight notes alone; the
+  altimeter setting before taxi follows the other checklists. `Before Taxi`
+  places ATIS, IFR clearance and the flight plan after the engine start
+  because MSFS 2024 users report that two display units stay dark on battery
+  power until `GEN 1` is online and that external power does not help
   ([forum](https://forums.flightsimulator.com/t/pilatus-pc-12-screens-not-working/731477)).
   `Taxi` opens with a request to Ground for pushback and lists the pushback
   itself later as optional.

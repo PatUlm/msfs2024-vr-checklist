@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "file": "item-086538447dfe6c20.opus",
-  "sha256": "84272b5423df844dd80ef97467b74751ae597636277e75be0882cf388c696ff3",
-  "recipeHash": "086538447dfe6c2022ccd0aba27466f6cd7bf522335a026363e179b263203bd8",
+  "file": "item-cbf79d35d96687e7.opus",
+  "sha256": "70d54e9fa6c4a20238b747af0ec1488e641c404098c46e6e7f533ef24c7211e0",
+  "recipeHash": "cbf79d35d96687e7828c75b6f558dfb1ca1886b78254744249eeda3c35ca965a",
   "recipe": {
     "voiceId": "nPczCjzI2devNBz1zQrb",
     "request": {
-      "text": "Altimeter: Set Q N H.",
+      "text": "Oxygen lever: On.",
       "model_id": "eleven_multilingual_v2",
       "voice_settings": {
         "stability": 0.75,
@@ -23,13 +23,13 @@
     "format": "ogg-opus-mono-48000-32k",
     "revision": 1
   },
-  "generatedAt": "2026-12-09T19:41:17.336Z",
+  "generatedAt": "2026-12-26T12:52:56.131Z",
   "provider": "ElevenLabs",
   "voice": "Brian",
   "generationPlan": "paid",
   "planEvidence": "Operator confirmed active Starter subscription before rendering.",
-  "requestId": "VMTK0ZVRZINiNjlQh9p5",
-  "characterCost": "8",
+  "requestId": "1jccJR9MTho31mTvCsse",
+  "characterCost": "4",
   "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "licenseNotice": "../README.md"
 }

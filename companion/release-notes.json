@@ -3,6 +3,16 @@
   "companionSince": "0.3.0",
   "releases": [
     {
+      "version": "0.23.1",
+      "date": "2026-12-26",
+      "highlight": "The PC-12 NGX checklist adds the oxygen lever and the altimeter settings.",
+      "features": [
+        "Turns the PC-12 NGX oxygen lever on before the engine start.",
+        "Sets both PC-12 NGX altimeters to QNH before taxi, to standard at the transition altitude and back to QNH in the descent."
+      ],
+      "fixes": []
+    },
+    {
       "version": "0.23.0",
       "date": "2026-12-26",
       "highlight": "The Pilatus PC-12 NGX gets a checklist for the full flight.",

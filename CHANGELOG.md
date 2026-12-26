@@ -7,6 +7,8 @@ Changelog, and the project uses Semantic Versioning.
 
 ## [Unreleased]
 
+## [0.23.1] - 2026-12-26
+
 ### Changed
 
 - The PC-12 NGX checklist turns the oxygen lever on before the engine start

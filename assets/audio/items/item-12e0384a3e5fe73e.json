@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "file": "item-1cb1d2aea40d769a.opus",
-  "sha256": "51e95501a333487297ab6f4c497246920775106f9f4cff60e1731475b76e4063",
-  "recipeHash": "1cb1d2aea40d769a7a50001fba4980819c4bb6e1ec9c5a33a4f6693c3d8dae34",
+  "file": "item-12e0384a3e5fe73e.opus",
+  "sha256": "256205be031f7c9447e0f8a18d1765b6a29fb11352d3e683c8a2d5434f57ea36",
+  "recipeHash": "12e0384a3e5fe73e5ec596565f03cade671d32a22fad1af1988ad2c835c86072",
   "recipe": {
     "voiceId": "nPczCjzI2devNBz1zQrb",
     "request": {
-      "text": "Landing Checklist. Below 130 knots, flaps: 40 degrees.",
+      "text": "Landing Checklist. Below 130 knots, flaps: 40 degrees, full.",
       "model_id": "eleven_multilingual_v2",
       "voice_settings": {
         "stability": 0.75,
@@ -23,13 +23,13 @@
     "format": "ogg-opus-mono-48000-32k",
     "revision": 1
   },
-  "generatedAt": "2026-12-09T19:41:19.080Z",
+  "generatedAt": "2026-12-26T11:07:25.370Z",
   "provider": "ElevenLabs",
   "voice": "Brian",
   "generationPlan": "paid",
   "planEvidence": "Operator confirmed active Starter subscription before rendering.",
-  "requestId": "XJ8uO6DsLqlNoBkWO6pU",
-  "characterCost": "22",
+  "requestId": "fRPHETRYxR56Vg9OxB2W",
+  "characterCost": "13",
   "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "licenseNotice": "../README.md"
 }

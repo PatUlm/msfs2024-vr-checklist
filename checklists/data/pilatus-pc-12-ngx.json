@@ -348,7 +348,8 @@
           "challenge": "Altimeter",
           "response": "Set QNH",
           "kind": "action",
-          "speech": "Altimeter: Set Q N H."
+          "speech": "Altimeter: Set Q N H.",
+          "decision": "Singular follows the manual (4-14); no Altimeters [1+2] as in other aircraft."
         },
         {
           "id": "landing-lights",
@@ -389,19 +390,18 @@
         {
           "id": "flaps",
           "challenge": "Flaps",
-          "response": "40°",
+          "response": "40° (Full)",
           "kind": "action",
           "condition": "Below Vfe: 130 kt",
-          "speech": "Below 130 knots, flaps: 40 degrees."
+          "speech": "Below 130 knots, flaps: 40 degrees, full."
         },
         {
           "id": "approach-speed",
           "challenge": "Approach Speed (Vapp)",
           "response": "85 kt",
           "kind": "action",
-          "condition": "Final approach, flaps 40°",
+          "condition": "Final approach, flaps 40°, maximum landing weight",
           "notes": [
-            "At maximum landing weight",
             "Otherwise follow the dynamic speed bug"
           ],
           "speech": "Approach speed V app, on final approach with flaps 40 degrees: 85 knots at maximum landing weight. Otherwise follow the dynamic speed bug."

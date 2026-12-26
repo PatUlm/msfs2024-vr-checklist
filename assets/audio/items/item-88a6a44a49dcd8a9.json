@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-88a6a44a49dcd8a9.opus",
+  "sha256": "0cd6cfa9a29812e70f568e35060bff7d42106f430e52496626e38e63799f8ccb",
+  "recipeHash": "88a6a44a49dcd8a95665acdf3d6a423d0e77dd3926e93dca172b4c96471c06cb",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Before Engine Start Checklist. Avionics master one and two: On.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:05.801Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "qkYlbb3R7nRhM5EYZUpt",
+  "characterCost": "25",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

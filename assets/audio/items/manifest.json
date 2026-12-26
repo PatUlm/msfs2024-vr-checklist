@@ -37,6 +37,11 @@
       "items": 34
     },
     {
+      "id": "pilatus-pc-12-ngx",
+      "revision": "2026-12-26",
+      "items": 56
+    },
+    {
       "id": "sikorsky-mh-60",
       "revision": "2026-10-04",
       "items": 37
@@ -1199,6 +1204,201 @@
       "recipeHash": "dfde2836e2fb94032ad8be91827abe31dc7c7cc3018fd7572cbf3bd67c06c8ae"
     },
     {
+      "file": "item-88a6a44a49dcd8a9.opus",
+      "sha256": "0cd6cfa9a29812e70f568e35060bff7d42106f430e52496626e38e63799f8ccb",
+      "recipeHash": "88a6a44a49dcd8a95665acdf3d6a423d0e77dd3926e93dca172b4c96471c06cb"
+    },
+    {
+      "file": "item-c68c0a628567718d.opus",
+      "sha256": "bf8d9ed1d11da763cd6713214b3b00cc6c4d4c5b1b103081f4d3918cd5929053",
+      "recipeHash": "c68c0a628567718d470c1dbcf91936c15640d378ae9fb8b600cb9815769ea274"
+    },
+    {
+      "file": "item-1ea509efc969e77c.opus",
+      "sha256": "b2c8d2190eacff99827f3f19e67159885dff42ba48c748f959b34d3bd8e753ec",
+      "recipeHash": "1ea509efc969e77c9d6037c75cad0676ad6b346a77046b576a9eb4b565437ab5"
+    },
+    {
+      "file": "item-e56e599005035a70.opus",
+      "sha256": "108a175a8adfa6377337b7c730d02541da91948eed308b786b5a5a04925fa74c",
+      "recipeHash": "e56e599005035a70a656b2c0eb3421dc0e8cf7ebcbb44918d9181b61075cbdcf"
+    },
+    {
+      "file": "item-1ed208b136e97bb3.opus",
+      "sha256": "dc0c65d9742db81175236d5b9a173886d86fa02e79e0f9c1f679b0bd4b6b596d",
+      "recipeHash": "1ed208b136e97bb3e5fa416c3380be009167aefc1198f9f5b4dab853ff8436c5"
+    },
+    {
+      "file": "item-1e784cfd92c7c34f.opus",
+      "sha256": "5959d92430279178224e178d7c373f5254ad6888442b2721c5cae414b7d66b98",
+      "recipeHash": "1e784cfd92c7c34f949e6a493996f8d09f45e1263af51f85b6d13b1fb16d31c1"
+    },
+    {
+      "file": "item-89db0c7af9999db4.opus",
+      "sha256": "fd1d4efa3d88c764493ecea4bffb1cf9f3f2575d9171d37c96f46568b1a83a28",
+      "recipeHash": "89db0c7af9999db45ae8574253965358e5e611f217f8285f814e487319d213c9"
+    },
+    {
+      "file": "item-78c14eb16d88357f.opus",
+      "sha256": "8ba04072d9c6bb9a61878ae52d41199e8ee941ba8f4621fdde41f03696361252",
+      "recipeHash": "78c14eb16d88357f32c7aea2cf1b72a766cdb734a74442809f436abf2aa5e3e7"
+    },
+    {
+      "file": "item-4aabf94be6c5af0f.opus",
+      "sha256": "d9c079bd10b91059a2c677e94d63cc0aa32de8990547c674b0eefd2f0c231f17",
+      "recipeHash": "4aabf94be6c5af0f56eece7e8035d8702c0155118020b1e14aef776ea2b6c95f"
+    },
+    {
+      "file": "item-ebd66216dfc54a38.opus",
+      "sha256": "485a70eb6a9d34761264579ec02f5ffe549bb9360d5dc2ab58889a0db49e3339",
+      "recipeHash": "ebd66216dfc54a381e99722648f572c6caf82d7ec26adf18eaac7c70e7b14fcb"
+    },
+    {
+      "file": "item-7e1c6b7a42c29381.opus",
+      "sha256": "8e0fb1e961ab8bdaffeca7c7801d0d501dc24e88200a6b1f61857f8bc9920a24",
+      "recipeHash": "7e1c6b7a42c293813b39fd66a6a0b1a155607b3fadf04c691069c258f598c31c"
+    },
+    {
+      "file": "item-3e38a09c2e3efe8a.opus",
+      "sha256": "7ec3896d473bf9494d40270c5a21dec4cd868369b5385f72828788bf14ee543c",
+      "recipeHash": "3e38a09c2e3efe8aac9a41db71d908a8b559613078cfbdcf422da1b12907bf97"
+    },
+    {
+      "file": "item-7ee523f051cbd1b4.opus",
+      "sha256": "d875b29c4edb2e4c106cec428bffb4d6c3b9fc411e391d62cdf08f1551e3afc4",
+      "recipeHash": "7ee523f051cbd1b4ee1bcb3132916c36997c231eebe06aa8287bab8aba450dfc"
+    },
+    {
+      "file": "item-c959534e0114ae42.opus",
+      "sha256": "c61656c4a3b383dc60c9370106a68c21d7ecf6d2080b56b2ca565865ac6ac598",
+      "recipeHash": "c959534e0114ae42c69c53c7fc467f6478d062063d232f1f77176bc21f92f154"
+    },
+    {
+      "file": "item-a602cc0b9833df83.opus",
+      "sha256": "fb46d78aec32a9cec0a52c867e9e0b6a769cc754b025a3ba95d32667bd67daf3",
+      "recipeHash": "a602cc0b9833df83dcb6b076345f1a0894c615ee5c11048a816618d2c4f19c99"
+    },
+    {
+      "file": "item-16c5da4cb7ab9b45.opus",
+      "sha256": "faee1265f4332a544ff3a5c51d82d98d4ba3372ad9d29ae9dd590e08ae6d9449",
+      "recipeHash": "16c5da4cb7ab9b45147cb36a5258f67e59c276dbe05f6a46af81c23849b209dc"
+    },
+    {
+      "file": "item-eceb0492a2fcf66d.opus",
+      "sha256": "4ea8f8b6a083d7aacac24e33625329f1dc2adfa967f39f399f7d155eda8bcef1",
+      "recipeHash": "eceb0492a2fcf66d780c6300c58408d59378ea23630624351e6c7bafba24081f"
+    },
+    {
+      "file": "item-470ec963d06dbf15.opus",
+      "sha256": "2d9c3eeb108e4933e66da1142799838d3bc95b6b0b8fea6504a0cc569cb4c6fd",
+      "recipeHash": "470ec963d06dbf15d31e938e840c3443f43b1e7e72fda41b00a766f54e0e5070"
+    },
+    {
+      "file": "item-95a688d3b15866e0.opus",
+      "sha256": "53d0d5b4c261261b8a700d48fd45c4b17c974b128bdd6789797b1d82172cb7e5",
+      "recipeHash": "95a688d3b15866e0da96d678aef6f9d245558ddbf391a2fb856a3a90d3dbd2de"
+    },
+    {
+      "file": "item-9006c42be09fb696.opus",
+      "sha256": "ed806f478f7968a2056edb9ee75507e86f6adf878dab07d9b2ee09b798269595",
+      "recipeHash": "9006c42be09fb696f8a5721aa87d49fce5806c03d86a293de871c9e001545c95"
+    },
+    {
+      "file": "item-b40359e795508155.opus",
+      "sha256": "81c0c33e906272e2dc2dd48e8bf193d59f481ec195f10b569e0bf18e74a79f91",
+      "recipeHash": "b40359e795508155a2f430e2f1dc08f8e6d899fd3b60a25b3df1918b26133809"
+    },
+    {
+      "file": "item-7128a575a9e980bf.opus",
+      "sha256": "cfc4db5482150529c90cdc33a5eb33f9e495b3d62465345944314d10ee947afd",
+      "recipeHash": "7128a575a9e980bf8a6347f92b240cbb4de6e97a9327f892bf84f7d9ae9bf32a"
+    },
+    {
+      "file": "item-e636d99170dff7c2.opus",
+      "sha256": "bea54a663b39b3814b069c53923cee3afe90cd5a79296a6a7eff298d826834cf",
+      "recipeHash": "e636d99170dff7c2cbf05b82cb09ce9ee0d3a9909d7b7a23c1d42c897210544f"
+    },
+    {
+      "file": "item-d83ea674213f74a3.opus",
+      "sha256": "b1331f0d35b0eb7dfee47e4efa32b9c545e2c58f491774039d5cb90bdcf2a3ec",
+      "recipeHash": "d83ea674213f74a3d41466736a0e3194ded271b46134b9d20612b553d0758a86"
+    },
+    {
+      "file": "item-086538447dfe6c20.opus",
+      "sha256": "84272b5423df844dd80ef97467b74751ae597636277e75be0882cf388c696ff3",
+      "recipeHash": "086538447dfe6c2022ccd0aba27466f6cd7bf522335a026363e179b263203bd8"
+    },
+    {
+      "file": "item-9fc7d0c308c3a4d9.opus",
+      "sha256": "1a3d750d2fa800f86b06c66ade643129512133e1cbb9759442ec6015d365ef51",
+      "recipeHash": "9fc7d0c308c3a4d9134bc9a28f0c17e53d29a3fb25780db3e3f1f4ae10cbb8ee"
+    },
+    {
+      "file": "item-b21640e9a260cf5e.opus",
+      "sha256": "69564df56ff750095f74f4bc5507b1be658803db27a47b739ecce5b42100a120",
+      "recipeHash": "b21640e9a260cf5e50e5e630b404f01441080a1788404649ace05b356691c889"
+    },
+    {
+      "file": "item-1cb1d2aea40d769a.opus",
+      "sha256": "51e95501a333487297ab6f4c497246920775106f9f4cff60e1731475b76e4063",
+      "recipeHash": "1cb1d2aea40d769a7a50001fba4980819c4bb6e1ec9c5a33a4f6693c3d8dae34"
+    },
+    {
+      "file": "item-b3b34f43785d4f01.opus",
+      "sha256": "367b5db168d3e622d94c29bed9b863eb15230914066d34a0f7efdbf87760f92f",
+      "recipeHash": "b3b34f43785d4f019940361530d4fa119972b133d7b31396c454b7ef4962769f"
+    },
+    {
+      "file": "item-5655f00cc443c62c.opus",
+      "sha256": "6a4336b01fe445fa40df53076d6ab544f0e1f20ae20a2b8baf1f354924e52433",
+      "recipeHash": "5655f00cc443c62c46bc62730bff55c5bc24910e9cea01da50dda72c9bb7dd0a"
+    },
+    {
+      "file": "item-e59ac7a4b589c07f.opus",
+      "sha256": "9b965bdf1912e9db8335e3b9aab5a0c90c77ed074e5e00c825e9abbd3a37ad92",
+      "recipeHash": "e59ac7a4b589c07fe214eaf87f674045c283c8747c42198c44ab39994d68a2a6"
+    },
+    {
+      "file": "item-c6603e510e5b89b1.opus",
+      "sha256": "370c2b21afc142bbebe2442ff06bf7873b1a20bb47b7fcfce4a9cc541effd3c9",
+      "recipeHash": "c6603e510e5b89b16e8e6a88d28684c828472d1be0da6eda5d136a26ba248556"
+    },
+    {
+      "file": "item-8ad79aa4180d4412.opus",
+      "sha256": "471f6379642bd0178f17def1bbca86e276dbd218a1e1364009f5b1a71ac1a684",
+      "recipeHash": "8ad79aa4180d44127a8e1a8e50d9174cae3d5fc0a467aceb963b8095b82718af"
+    },
+    {
+      "file": "item-4ca8cfb3378a18d5.opus",
+      "sha256": "d7d7d979c44c95eefdf3711677fc8c0c8c463ffd367b51f834e70475952e8690",
+      "recipeHash": "4ca8cfb3378a18d509cd42d985740aa2dc9ef40aa8203f937c30e9e9885b3193"
+    },
+    {
+      "file": "item-694b4c97411c42ac.opus",
+      "sha256": "50e87cd5d46cf91d3860b544ecb5385d3007098bc67d45fd6b83a0d47696e78d",
+      "recipeHash": "694b4c97411c42ac97048400ecd37d10edf8e6d1e7fb61e9ebec4fec3a2be224"
+    },
+    {
+      "file": "item-f9b0ac3a52146d48.opus",
+      "sha256": "bfc4fcad26239933e4fbe9754e89f3b11dcc1b4412fa49f8c5858c0478348b90",
+      "recipeHash": "f9b0ac3a52146d481579ece45805d573f06042db42e5cde74f06d016a9bda76c"
+    },
+    {
+      "file": "item-ed5623d147bf9f5d.opus",
+      "sha256": "88628a57953350826ddc08fd13ff9d792e9dcc90223cc4ca2603629ef27ec344",
+      "recipeHash": "ed5623d147bf9f5d02d2f57e403e06a72644637b4905771ffe4f4d38aa63c309"
+    },
+    {
+      "file": "item-aba81e777b6b0ef2.opus",
+      "sha256": "6b48414a9c196d8ec92a7fd2b0f4b507a848465046f5a81794f1ec9cfd935001",
+      "recipeHash": "aba81e777b6b0ef219749a26f03f092148e5440e18e20579973c2da8c4c452ee"
+    },
+    {
+      "file": "item-a95015fb47caeb62.opus",
+      "sha256": "0cfd144927fd93091e26dc599899b21fec6bb357ecfb68cccdfd5dc41f552761",
+      "recipeHash": "a95015fb47caeb6207f5aee9a968987e85f1be823714a24f6c35bed086f74d25"
+    },
+    {
       "file": "item-bd349c7bb01d2dbf.opus",
       "sha256": "390e74c98872305a351d704b18166dc3c8ee8cdab8000b8f21c1ff0b50348d70",
       "recipeHash": "bd349c7bb01d2dbf1893f4bf9c2ab9cf2f583c8a8248a619eb526c70cbc3dd75"
@@ -1344,11 +1544,6 @@
       "recipeHash": "5d67483e41296abc9820fa15e58a597a4fdd8b6b66a7fd3a944cd997aebb3eb4"
     },
     {
-      "file": "item-4aabf94be6c5af0f.opus",
-      "sha256": "d9c079bd10b91059a2c677e94d63cc0aa32de8990547c674b0eefd2f0c231f17",
-      "recipeHash": "4aabf94be6c5af0f56eece7e8035d8702c0155118020b1e14aef776ea2b6c95f"
-    },
-    {
       "file": "item-b920f59d0490bdea.opus",
       "sha256": "e28857c75d2cf6b5f6f3b252b07278ab5647eb53d4da236af0183327ba998598",
       "recipeHash": "b920f59d0490bdea1f098738b913151f3e958c8fdcb0b0af02504bf6872a6f94"
@@ -1450,8 +1645,10 @@
     "airbus-a400m/descent/runway-turn-off-lights": "item-1ea99738ccbe819b.opus",
     "airbus-a400m/taxi-to-runway/parking-brake": "item-e3a714a531cfd052.opus",
     "diamond-da42/taxi/parking-brake": "item-e3a714a531cfd052.opus",
+    "pilatus-pc-12-ngx/taxi/parking-brake": "item-e3a714a531cfd052.opus",
     "airbus-a400m/taxi-to-runway/taxi-hold-short": "item-de4fbed9dc2adf6e.opus",
     "diamond-da42/taxi/taxi-hold-short": "item-de4fbed9dc2adf6e.opus",
+    "pilatus-pc-12-ngx/taxi/taxi-hold-short": "item-de4fbed9dc2adf6e.opus",
     "airbus-a400m/before-takeoff/autopilot-flight-director": "item-db27723c29c00d74.opus",
     "airbus-a400m/before-takeoff/autopilot-altitude": "item-d3bfac596d5e00a3.opus",
     "airbus-a400m/before-takeoff/autopilot-speed": "item-4021d1145ca13285.opus",
@@ -1459,6 +1656,8 @@
     "airbus-a400m/before-takeoff/strobe-lights": "item-a35a8f23ab744ea2.opus",
     "airbus-a400m/before-takeoff/landing-lights": "item-ffd9d3c39289dcdf.opus",
     "diamond-da42/line-up-and-wait/landing-lights": "item-ffd9d3c39289dcdf.opus",
+    "pilatus-pc-12-ngx/line-up-and-wait/landing-lights": "item-ffd9d3c39289dcdf.opus",
+    "pilatus-pc-12-ngx/descent/landing-lights": "item-ffd9d3c39289dcdf.opus",
     "airbus-a400m/before-takeoff/departure-request": "item-4297d67716b01714.opus",
     "airbus-a400m/before-takeoff/taxi-to-runway": "item-0510783f860d2287.opus",
     "airbus-a400m/takeoff/power-levers-takeoff": "item-78381b9225b1ada9.opus",
@@ -1498,6 +1697,8 @@
     "airbus-a400m/landing/approach-speed": "item-06dc8b826e96cd01.opus",
     "airbus-a400m/after-landing/strobe-lights": "item-4486a6f81a333003.opus",
     "airbus-a400m/after-landing/landing-lights": "item-04a15f604965be2a.opus",
+    "pilatus-pc-12-ngx/climb/landing-lights": "item-04a15f604965be2a.opus",
+    "pilatus-pc-12-ngx/after-landing/landing-lights": "item-04a15f604965be2a.opus",
     "airbus-a400m/parking/apu-bleed": "item-ea08f30ba3484edd.opus",
     "airbus-a400m/parking/eng-master-off": "item-dfb1573981f094c5.opus",
     "airbus-a400m/parking/seat-belt-light": "item-2d79fab8fd3befb0.opus",
@@ -1535,6 +1736,8 @@
     "airbus-h125/engine-shutdown/pitot-heat": "item-9795e5d21a0e8158.opus",
     "airbus-h125/engine-shutdown/horn": "item-b47804612fd27de1.opus",
     "airbus-h125/engine-shutdown/taxi-light": "item-bf896f246aad12c5.opus",
+    "pilatus-pc-12-ngx/climb/taxi-light": "item-bf896f246aad12c5.opus",
+    "pilatus-pc-12-ngx/shutdown/taxi-light": "item-bf896f246aad12c5.opus",
     "airbus-h125/engine-shutdown/landing-light": "item-fac3134372310d76.opus",
     "airbus-h125/engine-shutdown/avionics": "item-655fc8b120acb62f.opus",
     "airbus-h125/engine-shutdown/starter-switch": "item-391d41bbd545670a.opus",
@@ -1577,22 +1780,31 @@
     "diamond-da42/before-taxi/avionics-master": "item-5accb12259995970.opus",
     "diamond-da42/before-taxi/cage": "item-f0d33d89dc0a9d69.opus",
     "diamond-da42/before-taxi/ifr-clearance": "item-18435bae45f30991.opus",
+    "pilatus-pc-12-ngx/before-taxi/ifr-clearance": "item-18435bae45f30991.opus",
     "diamond-da42/before-taxi/transponder": "item-c13c824b1498deba.opus",
     "diamond-da42/before-taxi/flight-plan": "item-86a9ddb40abfd906.opus",
+    "pilatus-pc-12-ngx/before-taxi/flight-plan": "item-86a9ddb40abfd906.opus",
     "diamond-da42/before-taxi/autopilot": "item-edf459f3c7330ede.opus",
     "diamond-da42/before-taxi/gear-fire-warning": "item-8a9768d73567005d.opus",
     "diamond-da42/before-taxi/engine-warm-up": "item-5587a24c4ecc5f51.opus",
     "diamond-da42/before-taxi/ecu-test": "item-01f80e875ccb113e.opus",
     "diamond-da42/taxi/pushback-request": "item-1776cc9d07d37a6c.opus",
+    "pilatus-pc-12-ngx/taxi/pushback-request": "item-1776cc9d07d37a6c.opus",
     "diamond-da42/taxi/taxi-light": "item-93f25396e111417c.opus",
+    "pilatus-pc-12-ngx/taxi/taxi-light": "item-93f25396e111417c.opus",
+    "pilatus-pc-12-ngx/after-landing/taxi-light": "item-93f25396e111417c.opus",
     "diamond-da42/taxi/pushback": "item-ca116e2dcc9b690a.opus",
+    "pilatus-pc-12-ngx/taxi/pushback": "item-ca116e2dcc9b690a.opus",
     "diamond-da42/taxi/taxi-clearance": "item-b5b1081ed1366858.opus",
+    "pilatus-pc-12-ngx/taxi/taxi-clearance": "item-b5b1081ed1366858.opus",
     "diamond-da42/line-up-and-wait/departure-request": "item-bab5a9849f194343.opus",
+    "pilatus-pc-12-ngx/line-up-and-wait/departure-request": "item-bab5a9849f194343.opus",
     "diamond-da42/line-up-and-wait/flaps": "item-5b21e7e9cc807236.opus",
     "diamond-da42/line-up-and-wait/taxi-lights": "item-2615f4fb4956ad70.opus",
     "diamond-da42/line-up-and-wait/fuel-pumps": "item-50a721a8f6c0217d.opus",
     "diamond-da42/line-up-and-wait/pitot-heat": "item-4794b26fabe951c1.opus",
     "diamond-da42/line-up-and-wait/taxi-to-runway": "item-7a4686ec14aebedf.opus",
+    "pilatus-pc-12-ngx/line-up-and-wait/taxi-to-runway": "item-7a4686ec14aebedf.opus",
     "diamond-da42/line-up-and-wait/heading": "item-da0b1edca65f3355.opus",
     "diamond-da42/take-off-and-climb/power-levers-takeoff": "item-29ca5ade8fa6f1af.opus",
     "diamond-da42/take-off-and-climb/rotation-speed": "item-f82a70d4bcb4295d.opus",
@@ -1634,6 +1846,46 @@
     "hughes-oh6a-500c/shutdown/rotor-brake-handle": "item-e315858695684a3f.opus",
     "hughes-oh6a-500c/shutdown/anti-collision-lights": "item-304823893eec1703.opus",
     "hughes-oh6a-500c/shutdown/electrical-power": "item-dfde2836e2fb9403.opus",
+    "pilatus-pc-12-ngx/before-engine-start/avionics-master": "item-88a6a44a49dcd8a9.opus",
+    "pilatus-pc-12-ngx/before-engine-start/stby-bus": "item-c68c0a628567718d.opus",
+    "pilatus-pc-12-ngx/before-engine-start/eps": "item-1ea509efc969e77c.opus",
+    "pilatus-pc-12-ngx/before-engine-start/batteries": "item-e56e599005035a70.opus",
+    "pilatus-pc-12-ngx/before-engine-start/gear": "item-1ed208b136e97bb3.opus",
+    "pilatus-pc-12-ngx/engine-start/nav-lights": "item-1e784cfd92c7c34f.opus",
+    "pilatus-pc-12-ngx/engine-start/beacon-light": "item-89db0c7af9999db4.opus",
+    "pilatus-pc-12-ngx/engine-start/engine-switch": "item-78c14eb16d88357f.opus",
+    "pilatus-pc-12-ngx/engine-start/generators": "item-4aabf94be6c5af0f.opus",
+    "sikorsky-mh-60/after-engine-start/generators": "item-4aabf94be6c5af0f.opus",
+    "pilatus-pc-12-ngx/engine-start/starter": "item-ebd66216dfc54a38.opus",
+    "pilatus-pc-12-ngx/before-taxi/atis": "item-7e1c6b7a42c29381.opus",
+    "pilatus-pc-12-ngx/before-taxi/speed-bugs": "item-3e38a09c2e3efe8a.opus",
+    "pilatus-pc-12-ngx/line-up-and-wait/strobe-lights": "item-7ee523f051cbd1b4.opus",
+    "pilatus-pc-12-ngx/before-takeoff/autopilot": "item-c959534e0114ae42.opus",
+    "pilatus-pc-12-ngx/before-takeoff/flaps": "item-a602cc0b9833df83.opus",
+    "pilatus-pc-12-ngx/before-takeoff/inertial-separator": "item-16c5da4cb7ab9b45.opus",
+    "pilatus-pc-12-ngx/before-takeoff/trim": "item-eceb0492a2fcf66d.opus",
+    "pilatus-pc-12-ngx/takeoff/power-control-lever": "item-470ec963d06dbf15.opus",
+    "pilatus-pc-12-ngx/takeoff/rotation-speed": "item-95a688d3b15866e0.opus",
+    "pilatus-pc-12-ngx/climb/gear": "item-9006c42be09fb696.opus",
+    "pilatus-pc-12-ngx/climb/flaps": "item-b40359e795508155.opus",
+    "pilatus-pc-12-ngx/climb/power-control-lever": "item-7128a575a9e980bf.opus",
+    "pilatus-pc-12-ngx/climb/inertial-separator": "item-e636d99170dff7c2.opus",
+    "pilatus-pc-12-ngx/descent/atis": "item-d83ea674213f74a3.opus",
+    "pilatus-pc-12-ngx/descent/altimeter": "item-086538447dfe6c20.opus",
+    "pilatus-pc-12-ngx/approach/gear": "item-9fc7d0c308c3a4d9.opus",
+    "pilatus-pc-12-ngx/approach/flaps": "item-b21640e9a260cf5e.opus",
+    "pilatus-pc-12-ngx/landing/flaps": "item-1cb1d2aea40d769a.opus",
+    "pilatus-pc-12-ngx/landing/approach-speed": "item-b3b34f43785d4f01.opus",
+    "pilatus-pc-12-ngx/after-landing/flaps": "item-5655f00cc443c62c.opus",
+    "pilatus-pc-12-ngx/after-landing/strobe-lights": "item-e59ac7a4b589c07f.opus",
+    "pilatus-pc-12-ngx/shutdown/parking-brake": "item-c6603e510e5b89b1.opus",
+    "pilatus-pc-12-ngx/shutdown/engine-cool-down": "item-8ad79aa4180d4412.opus",
+    "pilatus-pc-12-ngx/shutdown/engine-switch": "item-4ca8cfb3378a18d5.opus",
+    "pilatus-pc-12-ngx/shutdown/beacon-light": "item-694b4c97411c42ac.opus",
+    "pilatus-pc-12-ngx/shutdown/nav-lights": "item-f9b0ac3a52146d48.opus",
+    "pilatus-pc-12-ngx/shutdown/stby-bus": "item-ed5623d147bf9f5d.opus",
+    "pilatus-pc-12-ngx/shutdown/eps": "item-aba81e777b6b0ef2.opus",
+    "pilatus-pc-12-ngx/shutdown/batteries": "item-a95015fb47caeb62.opus",
     "sikorsky-mh-60/preparations/cargo-fuel": "item-bd349c7bb01d2dbf.opus",
     "sikorsky-mh-60/preparations/battery": "item-46350bbd3495d580.opus",
     "sikorsky-mh-60/preparations/strobe-lights": "item-a19759cf049548fa.opus",
@@ -1663,7 +1915,6 @@
     "sikorsky-mh-60/engine-start/engines-fly": "item-fc1ba945e640dcba.opus",
     "sikorsky-mh-60/engine-start/fuel-selectors-direct": "item-85a275d326aa8c33.opus",
     "sikorsky-mh-60/after-engine-start/air-source-ecs": "item-5d67483e41296abc.opus",
-    "sikorsky-mh-60/after-engine-start/generators": "item-4aabf94be6c5af0f.opus",
     "sikorsky-mh-60/after-engine-start/apu-generator": "item-b920f59d0490bdea.opus",
     "sikorsky-mh-60/after-engine-start/apu-control": "item-3fb038b5e36fdd2f.opus",
     "sikorsky-mh-60/after-engine-start/fuel-boost-pumps": "item-5065f9758b2183da.opus",

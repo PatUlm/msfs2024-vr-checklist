@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-3e38a09c2e3efe8a.opus",
+  "sha256": "7ec3896d473bf9494d40270c5a21dec4cd868369b5385f72828788bf14ee543c",
+  "recipeHash": "3e38a09c2e3efe8aac9a41db71d908a8b559613078cfbdcf422da1b12907bf97",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Speed Bugs: Set for takeoff",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:10.282Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "wgjTAcgwZ4KAavV3VQAM",
+  "characterCost": "11",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

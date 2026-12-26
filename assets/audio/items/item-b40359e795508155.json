@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-b40359e795508155.opus",
+  "sha256": "81c0c33e906272e2dc2dd48e8bf193d59f481ec195f10b569e0bf18e74a79f91",
+  "recipeHash": "b40359e795508155a2f430e2f1dc08f8e6d899fd3b60a25b3df1918b26133809",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Above 100 knots, flaps: Up.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:15.465Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "VSM3mRURjDa45YOwlySv",
+  "characterCost": "11",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-c959534e0114ae42.opus",
+  "sha256": "c61656c4a3b383dc60c9370106a68c21d7ecf6d2080b56b2ca565865ac6ac598",
+  "recipeHash": "c959534e0114ae42c69c53c7fc467f6478d062063d232f1f77176bc21f92f154",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Before Takeoff Checklist. Verify autopilot: Set. Track, altitude and navigation source.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:11.901Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "WA8TVWQ3zAQVoFuCtqw3",
+  "characterCost": "35",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

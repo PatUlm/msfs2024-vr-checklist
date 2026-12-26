@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-c6603e510e5b89b1.opus",
+  "sha256": "370c2b21afc142bbebe2442ff06bf7873b1a20bb47b7fcfce4a9cc541effd3c9",
+  "recipeHash": "c6603e510e5b89b16e8e6a88d28684c828472d1be0da6eda5d136a26ba248556",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Shutdown Checklist. Parking Brake: Set",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:21.647Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "MVIUAtALgblcSurFAlAf",
+  "characterCost": "15",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

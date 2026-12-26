@@ -7,6 +7,12 @@ Changelog, and the project uses Semantic Versioning.
 
 ## [Unreleased]
 
+### Added
+
+- Added a Pilatus PC-12 NGX checklist for the full flight from Before Engine
+  Start to Shutdown, including the ATC steps on the ground and the speeds and
+  limits for takeoff, approach and landing.
+
 ## [0.22.0] - 2026-11-07
 
 ### Changed

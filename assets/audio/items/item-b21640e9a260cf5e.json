@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-b21640e9a260cf5e.opus",
+  "sha256": "69564df56ff750095f74f4bc5507b1be658803db27a47b739ecce5b42100a120",
+  "recipeHash": "b21640e9a260cf5e50e5e630b404f01441080a1788404649ace05b356691c889",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Below 165 knots, flaps: 15 degrees.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:18.524Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "cORwoRbl6HqrYNix8jSF",
+  "characterCost": "14",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

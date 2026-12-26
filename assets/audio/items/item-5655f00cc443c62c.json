@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-5655f00cc443c62c.opus",
+  "sha256": "6a4336b01fe445fa40df53076d6ab544f0e1f20ae20a2b8baf1f354924e52433",
+  "recipeHash": "5655f00cc443c62c46bc62730bff55c5bc24910e9cea01da50dda72c9bb7dd0a",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "After Landing Checklist. After vacating the runway, flaps: Up.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:20.691Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "FwU7WHeYCPDvdTKscd4a",
+  "characterCost": "25",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

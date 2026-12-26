@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-16c5da4cb7ab9b45.opus",
+  "sha256": "faee1265f4332a544ff3a5c51d82d98d4ba3372ad9d29ae9dd590e08ae6d9449",
+  "recipeHash": "16c5da4cb7ab9b45147cb36a5258f67e59c276dbe05f6a46af81c23849b209dc",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Inertial separator: Open. The switch is on the ice protection panel.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:12.991Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "JL8zNjLd4DvJKjnnBcX4",
+  "characterCost": "27",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-1ea509efc969e77c.opus",
+  "sha256": "b2c8d2190eacff99827f3f19e67159885dff42ba48c748f959b34d3bd8e753ec",
+  "recipeHash": "1ea509efc969e77c9d6037c75cad0676ad6b346a77046b576a9eb4b565437ab5",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "E P S: Armed.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:06.744Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "t2YOZhLL5Ht9H6YTBpHE",
+  "characterCost": "5",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

@@ -5,6 +5,7 @@ import beechcraftBonanzaG36Data from "../../../../../checklists/data/beechcraft-
 import cessna152Data from "../../../../../checklists/data/cessna-152.json";
 import diamondDa42Data from "../../../../../checklists/data/diamond-da42.json";
 import hughesOh6a500cData from "../../../../../checklists/data/hughes-oh6a-500c.json";
+import pilatusPc12NgxData from "../../../../../checklists/data/pilatus-pc-12-ngx.json";
 import sikorskyMh60Data from "../../../../../checklists/data/sikorsky-mh-60.json";
 import { Checklist } from "./ChecklistModel";
 
@@ -20,5 +21,6 @@ export const checklists: readonly Checklist[] = [
   cessna152Data as Checklist,
   diamondDa42Data as Checklist,
   hughesOh6a500cData as Checklist,
+  pilatusPc12NgxData as Checklist,
   sikorskyMh60Data as Checklist,
 ];

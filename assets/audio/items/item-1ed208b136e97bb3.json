@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-1ed208b136e97bb3.opus",
+  "sha256": "dc0c65d9742db81175236d5b9a173886d86fa02e79e0f9c1f679b0bd4b6b596d",
+  "recipeHash": "1ed208b136e97bb3e5fa416c3380be009167aefc1198f9f5b4dab853ff8436c5",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Verify gear: Down.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:07.558Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "W1kSmRL4gK99LVlQ3DBW",
+  "characterCost": "7",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

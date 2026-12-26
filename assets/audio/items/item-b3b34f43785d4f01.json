@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-b3b34f43785d4f01.opus",
+  "sha256": "367b5db168d3e622d94c29bed9b863eb15230914066d34a0f7efdbf87760f92f",
+  "recipeHash": "b3b34f43785d4f019940361530d4fa119972b133d7b31396c454b7ef4962769f",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Approach speed V app, on final approach with flaps 40 degrees: 85 knots at maximum landing weight. Otherwise follow the dynamic speed bug.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:19.940Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "hpcXyZeInlEqRuImagxb",
+  "characterCost": "55",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

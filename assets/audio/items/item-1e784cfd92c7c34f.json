@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-1e784cfd92c7c34f.opus",
+  "sha256": "5959d92430279178224e178d7c373f5254ad6888442b2721c5cae414b7d66b98",
+  "recipeHash": "1e784cfd92c7c34f949e6a493996f8d09f45e1263af51f85b6d13b1fb16d31c1",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Engine Start Checklist. Navigation lights: On.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:08.027Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "iKo2bpv4lvSA5alzMeyT",
+  "characterCost": "18",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

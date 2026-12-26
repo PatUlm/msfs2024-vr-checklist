@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-7e1c6b7a42c29381.opus",
+  "sha256": "8e0fb1e961ab8bdaffeca7c7801d0d501dc24e88200a6b1f61857f8bc9920a24",
+  "recipeHash": "7e1c6b7a42c293813b39fd66a6a0b1a155607b3fadf04c691069c258f598c31c",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Before Taxi Checklist. A T C, A T I S: Get Q N H.",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-11T18:24:16.997Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "v1PDBv8a85fXkvBcz7Xq",
+  "characterCost": "20",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

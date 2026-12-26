@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "file": "item-ebd66216dfc54a38.opus",
+  "sha256": "485a70eb6a9d34761264579ec02f5ffe549bb9360d5dc2ab58889a0db49e3339",
+  "recipeHash": "ebd66216dfc54a381e99722648f572c6caf82d7ec26adf18eaac7c70e7b14fcb",
+  "recipe": {
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "request": {
+      "text": "Starter: Press",
+      "model_id": "eleven_multilingual_v2",
+      "voice_settings": {
+        "stability": 0.75,
+        "similarity_boost": 0.75,
+        "style": 0,
+        "use_speaker_boost": true,
+        "speed": 1
+      },
+      "seed": 9172026
+    },
+    "sourceFormat": "mp3_44100_128",
+    "profile": "clean",
+    "normalization": "loudnorm=I=-20:TP=-2:LRA=11",
+    "format": "ogg-opus-mono-48000-32k",
+    "revision": 1
+  },
+  "generatedAt": "2026-12-09T19:41:09.303Z",
+  "provider": "ElevenLabs",
+  "voice": "Brian",
+  "generationPlan": "paid",
+  "planEvidence": "Operator confirmed active Starter subscription before rendering.",
+  "requestId": "XwSBigIipuwJZTasbQGJ",
+  "characterCost": "6",
+  "ffmpegVersion": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "licenseNotice": "../README.md"
+}

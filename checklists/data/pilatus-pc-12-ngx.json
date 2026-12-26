@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "id": "pilatus-pc-12-ngx",
+  "title": "Pilatus PC-12 NGX",
+  "aircraft": {
+    "manufacturer": "Pilatus",
+    "model": "PC-12 NGX",
+    "msfsMatches": [
+      {
+        "atcModel": {
+          "contains": "PC12"
+        },
+        "title": {
+          "contains": "PC-12 NGX"
+        }
+      }
+    ]
+  },
+  "revision": "2026-12-26",
+  "sections": [
+    {
+      "id": "before-engine-start",
+      "title": "Before Engine Start",
+      "phase": "Engine Start",
+      "items": [
+        {
+          "id": "avionics-master",
+          "challenge": "Avionics Master [1+2]",
+          "response": "On",
+          "kind": "action",
+          "speech": "Avionics master one and two: On."
+        },
+        {
+          "id": "stby-bus",
+          "challenge": "STBY BUS",
+          "response": "On",
+          "kind": "action",
+          "speech": "Standby bus: On."
+        },
+        {
+          "id": "eps",
+          "challenge": "EPS",
+          "response": "Armed",
+          "kind": "action",
+          "speech": "E P S: Armed."
+        },
+        {
+          "id": "batteries",
+          "challenge": "Batteries [1+2]",
+          "response": "On",
+          "kind": "action",
+          "speech": "Batteries one and two: On."
+        },
+        {
+          "id": "gear",
+          "challenge": "Gear",
+          "response": "Down",
+          "kind": "verify",
+          "speech": "Verify gear: Down."
+        }
+      ]
+    },
+    {
+      "id": "engine-start",
+      "title": "Engine Start",
+      "phase": "Engine Start",
+      "items": [
+        {
+          "id": "nav-lights",
+          "challenge": "NAV Lights",
+          "response": "On",
+          "kind": "action",
+          "speech": "Navigation lights: On."
+        },
+        {
+          "id": "beacon-light",
+          "challenge": "Beacon Light",
+          "response": "On",
+          "kind": "action"
+        },
+        {
+          "id": "engine-switch",
+          "challenge": "Engine Switch",
+          "response": "Run",
+          "kind": "action"
+        },
+        {
+          "id": "generators",
+          "challenge": "Generators [1+2]",
+          "response": "On",
+          "kind": "action",
+          "speech": "Generators one and two: On."
+        },
+        {
+          "id": "starter",
+          "challenge": "Starter",
+          "response": "Press",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "id": "before-taxi",
+      "title": "Before Taxi",
+      "phase": "Taxi",
+      "decision": "ATIS, clearance and flight plan follow the engine start: in MSFS 2024 two display units stay dark until GEN 1 is online.",
+      "items": [
+        {
+          "id": "atis",
+          "challenge": "COM: ATIS",
+          "response": "Get QNH",
+          "kind": "communication",
+          "speech": "A T C, A T I S: Get Q N H."
+        },
+        {
+          "id": "ifr-clearance",
+          "challenge": "COM: Clearance",
+          "response": "Request IFR clearance",
+          "kind": "communication",
+          "speech": "A T C clearance: Request I F R clearance."
+        },
+        {
+          "id": "flight-plan",
+          "challenge": "Flight Plan",
+          "response": "As required",
+          "kind": "action"
+        },
+        {
+          "id": "speed-bugs",
+          "challenge": "Speed Bugs",
+          "response": "Set for takeoff",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "id": "taxi",
+      "title": "Taxi",
+      "phase": "Taxi",
+      "items": [
+        {
+          "id": "pushback-request",
+          "challenge": "COM: Ground",
+          "response": "Request pushback",
+          "kind": "communication",
+          "speech": "A T C ground: Request pushback."
+        },
+        {
+          "id": "taxi-light",
+          "challenge": "Taxi Light",
+          "response": "On",
+          "kind": "action"
+        },
+        {
+          "id": "parking-brake",
+          "challenge": "Parking Brake",
+          "response": "Release",
+          "kind": "action"
+        },
+        {
+          "id": "pushback",
+          "challenge": "Pushback",
+          "response": "Proceed",
+          "kind": "optional"
+        },
+        {
+          "id": "taxi-clearance",
+          "challenge": "COM: Ground",
+          "response": "Request taxi to runway",
+          "kind": "communication",
+          "speech": "A T C ground: Request taxi to the runway."
+        },
+        {
+          "id": "taxi-hold-short",
+          "challenge": "Taxi to",
+          "response": "Hold Short Line",
+          "kind": "action",
+          "notes": [
+            "Maximum 20 kt ground speed per career mode rules"
+          ],
+          "speech": "Taxi to the hold-short line, maximum 20 knots ground speed, per career mode rules.",
+          "decision": "Taxi to...<destination> follows the existing wording and reads naturally; the preposition stays in the challenge. 20 kt ground speed is the MSFS 2024 career-mode taxi limit."
+        }
+      ]
+    },
+    {
+      "id": "line-up-and-wait",
+      "title": "Line-Up and Wait",
+      "phase": "Departure",
+      "items": [
+        {
+          "id": "departure-request",
+          "challenge": "COM: Tower",
+          "response": "Request departure",
+          "kind": "communication",
+          "speech": "A T C tower: Request departure."
+        },
+        {
+          "id": "strobe-lights",
+          "challenge": "Strobe Lights",
+          "response": "On",
+          "kind": "action"
+        },
+        {
+          "id": "landing-lights",
+          "challenge": "Landing Lights",
+          "response": "On",
+          "kind": "action"
+        },
+        {
+          "id": "taxi-to-runway",
+          "challenge": "Taxi to",
+          "response": "Runway",
+          "kind": "action",
+          "notes": [
+            "Maximum 20 kt ground speed per career mode rules"
+          ],
+          "speech": "Taxi to the runway, maximum 20 knots ground speed, per career mode rules.",
+          "decision": "Taxi to...<destination> follows the existing wording and reads naturally; the preposition stays in the challenge. 20 kt ground speed is the MSFS 2024 career-mode taxi limit."
+        }
+      ]
+    },
+    {
+      "id": "before-takeoff",
+      "title": "Before Takeoff",
+      "phase": "Departure",
+      "items": [
+        {
+          "id": "autopilot",
+          "challenge": "Autopilot",
+          "response": "Set",
+          "kind": "verify",
+          "notes": [
+            "Track, altitude and navigation source"
+          ],
+          "speech": "Verify autopilot: Set. Track, altitude and navigation source."
+        },
+        {
+          "id": "flaps",
+          "challenge": "Flaps",
+          "response": "15°",
+          "kind": "action",
+          "speech": "Flaps: 15 degrees."
+        },
+        {
+          "id": "inertial-separator",
+          "challenge": "INERT SEP",
+          "response": "Open",
+          "kind": "action",
+          "notes": [
+            "On the ICE PROTECTION panel"
+          ],
+          "speech": "Inertial separator: Open. The switch is on the ice protection panel."
+        },
+        {
+          "id": "trim",
+          "challenge": "Trim",
+          "response": "Green range",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "id": "takeoff",
+      "title": "Takeoff",
+      "phase": "Departure",
+      "items": [
+        {
+          "id": "power-control-lever",
+          "challenge": "Power Control Lever",
+          "response": "T/O",
+          "kind": "action",
+          "speech": "Power control lever: Takeoff."
+        },
+        {
+          "id": "rotation-speed",
+          "challenge": "Rotation Speed (Vr)",
+          "response": "82 kt",
+          "kind": "action",
+          "condition": "Flaps 15°, maximum takeoff weight",
+          "speech": "With flaps 15 degrees at maximum takeoff weight, rotation speed V R: 82 knots."
+        }
+      ]
+    },
+    {
+      "id": "climb",
+      "title": "Climb",
+      "phase": "Departure",
+      "items": [
+        {
+          "id": "gear",
+          "challenge": "Gear",
+          "response": "Up",
+          "kind": "action",
+          "condition": "Positive climb",
+          "speech": "Gear: Up, after positive climb."
+        },
+        {
+          "id": "flaps",
+          "challenge": "Flaps",
+          "response": "Up",
+          "kind": "action",
+          "condition": "Above 100 kt",
+          "speech": "Above 100 knots, flaps: Up."
+        },
+        {
+          "id": "power-control-lever",
+          "challenge": "Power Control Lever",
+          "response": "MCP",
+          "kind": "action",
+          "speech": "Power control lever: M C P."
+        },
+        {
+          "id": "landing-lights",
+          "challenge": "Landing Lights",
+          "response": "Off",
+          "kind": "action"
+        },
+        {
+          "id": "taxi-light",
+          "challenge": "Taxi Light",
+          "response": "Off",
+          "kind": "action"
+        },
+        {
+          "id": "inertial-separator",
+          "challenge": "INERT SEP",
+          "response": "Closed",
+          "kind": "action",
+          "speech": "Inertial separator: Closed."
+        }
+      ]
+    },
+    {
+      "id": "descent",
+      "title": "Descent",
+      "phase": "Descent",
+      "items": [
+        {
+          "id": "atis",
+          "challenge": "COM: ATIS",
+          "response": "Get QNH",
+          "kind": "communication",
+          "speech": "A T C, A T I S: Get Q N H."
+        },
+        {
+          "id": "altimeter",
+          "challenge": "Altimeter",
+          "response": "Set QNH",
+          "kind": "action",
+          "speech": "Altimeter: Set Q N H."
+        },
+        {
+          "id": "landing-lights",
+          "challenge": "Landing Lights",
+          "response": "On",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "title": "Approach",
+      "phase": "Approach",
+      "items": [
+        {
+          "id": "gear",
+          "challenge": "Gear",
+          "response": "Down",
+          "kind": "action",
+          "condition": "Below Vlo: 180 kt",
+          "speech": "Below 180 knots, gear: Down."
+        },
+        {
+          "id": "flaps",
+          "challenge": "Flaps",
+          "response": "15°",
+          "kind": "action",
+          "condition": "Below Vfe: 165 kt",
+          "speech": "Below 165 knots, flaps: 15 degrees."
+        }
+      ]
+    },
+    {
+      "id": "landing",
+      "title": "Landing",
+      "phase": "Landing",
+      "items": [
+        {
+          "id": "flaps",
+          "challenge": "Flaps",
+          "response": "40°",
+          "kind": "action",
+          "condition": "Below Vfe: 130 kt",
+          "speech": "Below 130 knots, flaps: 40 degrees."
+        },
+        {
+          "id": "approach-speed",
+          "challenge": "Approach Speed (Vapp)",
+          "response": "85 kt",
+          "kind": "action",
+          "condition": "Final approach, flaps 40°",
+          "notes": [
+            "At maximum landing weight",
+            "Otherwise follow the dynamic speed bug"
+          ],
+          "speech": "Approach speed V app, on final approach with flaps 40 degrees: 85 knots at maximum landing weight. Otherwise follow the dynamic speed bug."
+        }
+      ]
+    },
+    {
+      "id": "after-landing",
+      "title": "After Landing",
+      "phase": "After Landing",
+      "items": [
+        {
+          "id": "flaps",
+          "challenge": "Flaps",
+          "response": "Up",
+          "kind": "action",
+          "condition": "Runway vacated",
+          "speech": "After vacating the runway, flaps: Up."
+        },
+        {
+          "id": "strobe-lights",
+          "challenge": "Strobe Lights",
+          "response": "Off",
+          "kind": "action"
+        },
+        {
+          "id": "landing-lights",
+          "challenge": "Landing Lights",
+          "response": "Off",
+          "kind": "action"
+        },
+        {
+          "id": "taxi-light",
+          "challenge": "Taxi Light",
+          "response": "On",
+          "kind": "action"
+        }
+      ]
+    },
+    {
+      "id": "shutdown",
+      "title": "Shutdown",
+      "phase": "Shutdown",
+      "items": [
+        {
+          "id": "parking-brake",
+          "challenge": "Parking Brake",
+          "response": "Set",
+          "kind": "action"
+        },
+        {
+          "id": "engine-cool-down",
+          "challenge": "Engine Cool-Down",
+          "response": "2 min",
+          "kind": "action",
+          "notes": [
+            "At ground idle"
+          ],
+          "speech": "Engine cool-down: Wait 2 minutes at ground idle."
+        },
+        {
+          "id": "engine-switch",
+          "challenge": "Engine Switch",
+          "response": "Off",
+          "kind": "action"
+        },
+        {
+          "id": "taxi-light",
+          "challenge": "Taxi Light",
+          "response": "Off",
+          "kind": "action"
+        },
+        {
+          "id": "beacon-light",
+          "challenge": "Beacon Light",
+          "response": "Off",
+          "kind": "action"
+        },
+        {
+          "id": "nav-lights",
+          "challenge": "NAV Lights",
+          "response": "Off",
+          "kind": "action",
+          "speech": "Navigation lights: Off."
+        },
+        {
+          "id": "stby-bus",
+          "challenge": "STBY BUS",
+          "response": "Off",
+          "kind": "action",
+          "speech": "Standby bus: Off."
+        },
+        {
+          "id": "eps",
+          "challenge": "EPS",
+          "response": "Off",
+          "kind": "action",
+          "speech": "E P S: Off."
+        },
+        {
+          "id": "batteries",
+          "challenge": "Batteries [1+2]",
+          "response": "Off",
+          "kind": "action",
+          "speech": "Batteries one and two: Off."
+        }
+      ]
+    }
+  ]
+}

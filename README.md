@@ -109,6 +109,7 @@ reads out the next open item as soon as it becomes current.
 | Cessna 152             | MSFS default            | Departure, Climb, Approach, Landing                  |
 | Diamond DA42           | COWS (Orbx/Marketplace) | Before Engine Start to Approach, including ATC       |
 | Hughes OH-6A / 500C    | Taog's Hangar           | Before Start, Engine Start, Before Takeoff, Shutdown |
+| Pilatus PC-12 NGX      | MSFS default            | Full flight, Before Engine Start to Shutdown, ATC    |
 | Sikorsky MH-60         | Miltech Simulations     | Preparations, APU and engine start                   |
 
 Scope and coverage differ by aircraft, and more checklists follow with
